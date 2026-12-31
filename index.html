@@ -1,0 +1,753 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Mr.Suarez 💙</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #dceeff, #c5dcf5);
+    overflow: hidden;
+}
+
+/* INTRO SCREEN */
+.intro-screen {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    background: linear-gradient(
+        135deg,
+        #d9eaff,
+        #a9cbed,
+        #e8f4ff
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: opacity 1.2s ease, visibility 1.2s;
+}
+
+.intro-screen.hide {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.intro-title {
+    color: #426c9b;
+    font-size: 27px;
+    text-align: center;
+    margin-bottom: 10px;
+    animation: fadeIn 2s ease;
+}
+
+.intro-subtitle {
+    color: #6388af;
+    font-size: 13px;
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+/* FLOWER GARDEN */
+.garden {
+    height: 270px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 35px;
+    position: relative;
+}
+
+.flower {
+    position: relative;
+    width: 65px;
+    height: 210px;
+    transform-origin: bottom center;
+    animation: grow 2s ease-out forwards;
+}
+
+.flower:nth-child(2) {
+    animation-delay: .5s;
+}
+
+.flower:nth-child(3) {
+    animation-delay: 1s;
+}
+
+/* STEM */
+.stem {
+    position: absolute;
+    bottom: 0;
+    left: 30px;
+    width: 6px;
+    height: 125px;
+    background: linear-gradient(#6fa77d, #397b59);
+    border-radius: 10px;
+    transform: scaleY(0);
+    transform-origin: bottom;
+    animation: stemGrow 2s ease-out forwards;
+}
+
+.flower:nth-child(2) .stem {
+    animation-delay: .5s;
+}
+
+.flower:nth-child(3) .stem {
+    animation-delay: 1s;
+}
+
+/* LEAVES */
+.leaf {
+    position: absolute;
+    bottom: 45px;
+    left: 32px;
+    width: 35px;
+    height: 16px;
+    background: #65a77b;
+    border-radius: 100% 0 100% 0;
+    transform: rotate(-25deg) scale(0);
+    animation: leafGrow 1s ease-out 1.5s forwards;
+}
+
+.leaf.two {
+    bottom: 80px;
+    left: -4px;
+    transform: rotate(35deg) scale(0);
+    animation-delay: 1.8s;
+}
+
+/* TULIP FLOWER */
+.tulip {
+    position: absolute;
+    top: 12px;
+    left: 7px;
+    width: 52px;
+    height: 65px;
+    transform-origin: bottom center;
+    transform: scale(0);
+    animation: bloom 1.5s ease-out 1.5s forwards;
+}
+
+.flower:nth-child(2) .tulip {
+    animation-delay: 2s;
+}
+
+.flower:nth-child(3) .tulip {
+    animation-delay: 2.5s;
+}
+
+.petal {
+    position: absolute;
+    bottom: 0;
+    width: 27px;
+    height: 50px;
+    background: linear-gradient(135deg, #8fc4fa, #397bc1);
+    border-radius: 50% 50% 15% 15%;
+    border: 1px solid #6fa8e3;
+}
+
+.petal.left {
+    left: 0;
+    transform: rotate(-22deg);
+}
+
+.petal.center {
+    left: 13px;
+    height: 58px;
+    z-index: 2;
+    background: linear-gradient(135deg, #c2e1ff, #659edc);
+}
+
+.petal.right {
+    right: 0;
+    transform: rotate(22deg);
+}
+
+/* FLOWER ANIMATIONS */
+@keyframes grow {
+    from {
+        transform: scale(.3);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes stemGrow {
+    to {
+        transform: scaleY(1);
+    }
+}
+
+@keyframes leafGrow {
+    to {
+        transform: rotate(-25deg) scale(1);
+    }
+}
+
+@keyframes bloom {
+    0% {
+        transform: scale(0) rotate(-20deg);
+    }
+    70% {
+        transform: scale(1.2) rotate(5deg);
+    }
+    100% {
+        transform: scale(1) rotate(0);
+    }
+}
+
+/* FLOATING HEARTS */
+.heart {
+    position: absolute;
+    bottom: -30px;
+    color: #ffffff;
+    font-size: 22px;
+    animation: floatHeart 7s linear infinite;
+    opacity: 0;
+}
+
+.heart:nth-child(1) {
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.heart:nth-child(2) {
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.heart:nth-child(3) {
+    left: 70%;
+    animation-delay: 1s;
+}
+
+.heart:nth-child(4) {
+    left: 90%;
+    animation-delay: 3s;
+}
+
+@keyframes floatHeart {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+    20% {
+        opacity: .8;
+    }
+    100% {
+        transform: translateY(-100vh);
+        opacity: 0;
+    }
+}
+
+/* OPEN BUTTON */
+.open-button {
+    margin-top: 40px;
+    padding: 14px 28px;
+    border: 1px solid white;
+    border-radius: 30px;
+    background: #ffffffcc;
+    color: #527da9;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #6c99c955;
+    opacity: 0;
+    animation: buttonAppear 1s ease 4s forwards;
+    transition: .3s;
+}
+
+.open-button:hover {
+    background: #8db5df;
+    color: white;
+    transform: scale(1.05);
+}
+
+@keyframes buttonAppear {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PASSWORD PAGE */
+.password-page {
+    min-height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    animation: fadeIn 1.5s ease;
+}
+
+.password-page.show {
+    display: flex;
+}
+
+.keypad {
+    width: 320px;
+    padding: 30px 25px;
+    border-radius: 30px;
+    background: #ffffffed;
+    box-shadow: 0 10px 35px #789bc855;
+    text-align: center;
+}
+
+h2 {
+    color: #527da9;
+}
+
+.subtitle {
+    color: #819dbb;
+    font-size: 12px;
+}
+/* HOME LOGO */
+.home-logo {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #ffffffdd;
+    color: #527da9;
+    font-size: 23px;
+    text-decoration: none;
+    border: 1px solid white;
+    box-shadow: 0 5px 15px #789bc833;
+    transition: .3s;
+}
+
+.home-logo:hover {
+    background: #8db5df;
+    color: white;
+    transform: scale(1.1);
+}
+
+.password-box {
+    display: flex;
+    align-items: center;
+    background: #edf5ff;
+    border: 2px solid #c5dcf5;
+    border-radius: 15px;
+    padding: 12px;
+    margin: 20px 0;
+}
+
+#password {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    text-align: center;
+    font-size: 22px;
+    letter-spacing: 8px;
+    color: #527da9;
+}
+
+.numbers {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.numbers button {
+    height: 55px;
+    border: none;
+    border-radius: 15px;
+    background: #dceaff;
+    color: #527da9;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.numbers button:hover {
+    background: #bdd5f2;
+}
+
+.enter {
+    background: #8db5df !important;
+    color: white !important;
+}
+
+#message {
+    color: #6288b2;
+    font-size: 13px;
+    margin-top: 18px;
+}
+
+/* SIDE BUNNY STICKERS */
+.sticker-left,
+.sticker-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.sticker-left img,
+.sticker-right img {
+    width: 330px;
+    height: 350px;
+    object-fit: contain;
+}
+
+.sticker-left span,
+.sticker-right span {
+    color: #527da9;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* WRONG PASSWORD PAGE */
+.wrong-page {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #dceeff,
+        #c5dcf5,
+        #e8f4ff
+    );
+    overflow: hidden;
+    animation: fadeIn 1s ease;
+}
+
+.wrong-page.show {
+    display: flex;
+}
+
+/* BUNNY ANIMATION */
+.bunny-scene {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 20px;
+}
+
+.bunny-scene img {
+    width: 150px;
+    height: 160px;
+    object-fit: contain;
+    animation: bunnyBounce 2s ease-in-out infinite;
+}
+
+.bunny-scene img:last-child {
+    animation-delay: .4s;
+}
+
+@keyframes bunnyBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* WRONG PASSWORD TEXT */
+.wrong-title {
+    color: #527da9;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.wrong-message {
+    color: #6388af;
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 330px;
+}
+
+/* TRY AGAIN BUTTON */
+.try-again {
+    margin-top: 25px;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #8db5df;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #6c99c955;
+    transition: .3s;
+}
+
+.try-again:hover {
+    transform: scale(1.08);
+    background: #659edc;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    .sticker-left img,
+    .sticker-right img {
+        width: 55px;
+        height: 70px;
+    }
+
+    .password-page {
+        gap: 5px;
+    }
+
+    .keypad {
+        width: min(320px, 100%);
+        padding: 25px 18px;
+    }
+
+    .bunny-scene img {
+        width: 110px;
+        height: 120px;
+    }
+
+    .wrong-title {
+        font-size: 21px;
+    }
+
+    .wrong-message {
+        font-size: 13px;
+    }
+
+    .intro-title {
+        font-size: 23px;
+    }
+
+    .garden {
+        gap: 20px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+    <a href="index.html"
+   class="home-logo"
+   title="Back to Start">
+    🏠
+</a>
+
+<!-- FLOWER INTRO -->
+<div class="intro-screen" id="intro">
+
+    <div class="heart">♡</div>
+    <div class="heart">✧</div>
+    <div class="heart">💙</div>
+    <div class="heart">♡</div>
+
+    <h1 class="intro-title">
+        A little something for you ♡
+    </h1>
+
+    <p class="intro-subtitle">
+        Watch these flowers bloom, just for you...
+    </p>
+
+    <div class="garden">
+
+        <!-- TULIP 1 -->
+        <div class="flower">
+            <div class="tulip">
+                <div class="petal left"></div>
+                <div class="petal center"></div>
+                <div class="petal right"></div>
+            </div>
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf two"></div>
+        </div>
+
+        <!-- TULIP 2 -->
+        <div class="flower">
+            <div class="tulip">
+                <div class="petal left"></div>
+                <div class="petal center"></div>
+                <div class="petal right"></div>
+            </div>
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf two"></div>
+        </div>
+
+        <!-- TULIP 3 -->
+        <div class="flower">
+            <div class="tulip">
+                <div class="petal left"></div>
+                <div class="petal center"></div>
+                <div class="petal right"></div>
+            </div>
+            <div class="stem"></div>
+            <div class="leaf"></div>
+            <div class="leaf two"></div>
+        </div>
+
+    </div>
+
+    <button class="open-button" onclick="openSurprise()">
+        Open My Little Surprise 💙
+    </button>
+
+</div>
+
+
+<!-- PASSWORD PAGE -->
+<div class="password-page" id="passwordPage">
+
+    <div class="sticker-left">
+        <img src="stickers/bunny.gif" alt="Moving bunny">
+        <span>♡ hello! ♡</span>
+    </div>
+
+    <div class="keypad">
+
+        <h2>♡ Hello, Mr.Suarez ♡</h2>
+
+        <p class="subtitle">
+            A little place made just for you 🦋
+        </p>
+
+        <div class="password-box">
+            <input
+                type="password"
+                id="password"
+                placeholder="••••••"
+                readonly
+            >
+        </div>
+
+        <div class="numbers">
+
+            <button onclick="addNumber('1')">1</button>
+            <button onclick="addNumber('2')">2</button>
+            <button onclick="addNumber('3')">3</button>
+
+            <button onclick="addNumber('4')">4</button>
+            <button onclick="addNumber('5')">5</button>
+            <button onclick="addNumber('6')">6</button>
+
+            <button onclick="addNumber('7')">7</button>
+            <button onclick="addNumber('8')">8</button>
+            <button onclick="addNumber('9')">9</button>
+
+            <button onclick="deleteNumber()">⌫</button>
+            <button onclick="addNumber('0')">0</button>
+            <button class="enter" onclick="checkPassword()">♡</button>
+
+        </div>
+
+        <p id="message">
+            💙 you're my favorite person 💙
+        </p>
+
+    </div>
+
+    <div class="sticker-right">
+        <img src="stickers/bunnys.gif" alt="Moving kitty">
+        <span>miss u! 🎀</span>
+    </div>
+
+</div>
+
+
+<!-- WRONG PASSWORD BUNNY PAGE -->
+<div class="wrong-page" id="wrongPage">
+
+    <div class="bunny-scene">
+
+        <img
+            src="stickers/password.gif"
+            alt="Cute bunny"
+        >
+
+        <img
+            src="stickers/password2.gif"
+            alt="Bunny friend"
+        >
+
+    </div>
+
+    <h2 class="wrong-title">
+        Oopsie! Wrong guess! 🐰
+    </h2>
+
+    <p class="wrong-message">
+
+        Try it again, Mr.Suarez! ♡
+
+        <br><br>
+
+        Here's a little hint for you...
+
+        <br>
+
+        It's the special day that God gave us
+        a wonderful man like you. 💙
+
+        <br><br>
+
+        A day worth celebrating,
+        because the world became brighter
+        when someone as special as you
+        came into it. 🦋
+
+    </p>
+
+    <button class="try-again" onclick="tryAgain()">
+        Try Again, Mr.Suarez ♡
+    </button>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,220 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hello, 2027! 🐰💙</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #dceeff,
+        #c4dcf5,
+        #edf6ff,
+        #d8eaff
+    );
+    color: #527da9;
+}
+
+.container {
+    max-width: 550px;
+    width: 100%;
+    padding: 40px 25px;
+    text-align: center;
+    background: rgba(255,255,255,.85);
+    border: 3px solid white;
+    border-radius: 30px;
+    box-shadow: 0 15px 40px #789bc833;
+    animation: appear 1.2s ease;
+}
+
+.decoration {
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.bunny {
+    width: 220px;
+    max-width: 85%;
+    border-radius: 20px;
+    margin: 10px auto 20px;
+    display: block;
+    animation: float 3s infinite ease-in-out;
+}
+
+h1 {
+    font-size: 35px;
+    color: #426c9b;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    font-size: 17px;
+    color: #7198c1;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.message {
+    font-size: 14px;
+    line-height: 2;
+    color: #6688ad;
+    margin: 15px 0;
+}
+
+.highlight {
+    color: #426c9b;
+    font-weight: bold;
+}
+
+.ending {
+    margin-top: 25px;
+    font-size: 15px;
+    color: #527da9;
+    font-style: italic;
+}
+
+button {
+    margin-top: 25px;
+    padding: 13px 28px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background: #8db5df;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: #527da9;
+    transform: scale(1.05);
+}
+
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #819dbb;
+}
+
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 500px) {
+    h1 {
+        font-size: 29px;
+    }
+
+    .container {
+        padding: 35px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="decoration">
+        🦋 ♡ ☁️ ♡ 🦋
+    </div>
+
+    <!-- BUNNY GIF -->
+    <img
+        class="bunny"
+        src="stickers/bye.gif"
+        alt="Cute welcoming bunny"
+    >
+
+    <h1>Welcome, 2027! 💙</h1>
+
+    <p class="subtitle">
+        A new year, a new beginning! ✨
+    </p>
+
+    <div class="message">
+
+        <p>
+            Here's to another year of endless possibilities,
+            beautiful memories, and new adventures!
+        </p>
+
+        <p>
+            <span class="highlight">
+                Live your 2027 to the fullest.
+            </span>
+            Don't be afraid to dream big, take chances,
+            and chase everything your heart desires.
+        </p>
+
+        <p>
+            May you achieve your dreams, reach your goals,
+            discover new things, and become the best version
+            of yourself.
+        </p>
+
+        <p>
+            Even when things get difficult, remember to
+            keep going, keep believing in yourself,
+            and never forget to be happy.
+        </p>
+
+        <p>
+            You deserve a year filled with genuine smiles,
+            peaceful days, exciting opportunities,
+            and countless reasons to be grateful.
+        </p>
+
+    </div>
+
+    <div class="ending">
+        "Make this year a chapter you'll be proud of." ♡
+        <br><br>
+        Happy New Year! 🐰💙
+    </div>
+
+    <button onclick="window.location.href='index.html'">
+        🏠 GOODBYE!!!
+    </button>
+
+    <div class="footer">
+        ♡ New year, new memories, endless possibilities. ♡
+    </div>
+
+</div>
+
+</body>
+</html>
