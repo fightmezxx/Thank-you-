@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="en">
@@ -319,3 +320,326 @@ function goBack() {
 
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NO NONONO! 🐰💙</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 75px 20px 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #dceeff,
+        #b9d7f5,
+        #edf6ff
+    );
+    color: #527da9;
+}
+
+/* HOME LOGO */
+.home-logo {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #ffffffdd;
+    color: #527da9;
+    font-size: 23px;
+    text-decoration: none;
+    border: 1px solid white;
+    box-shadow: 0 5px 15px #789bc833;
+    transition: .3s;
+}
+
+.home-logo:hover {
+    background: #8db5df;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* MAIN CARD */
+.card {
+    width: min(100%, 480px);
+    padding: 30px 25px;
+    border-radius: 35px;
+    background: #ffffffed;
+    border: 2px solid white;
+    box-shadow: 0 15px 45px #779bc955;
+    text-align: center;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(.9);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.top {
+    color: #8aabc9;
+    font-size: 13px;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #527da9;
+    margin: 15px 0;
+}
+
+/* BIG BUNNY */
+.bunny {
+    width: 290px;
+    height: 290px;
+    max-width: 100%;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;
+    animation: shake 1.5s ease-in-out infinite;
+}
+
+@keyframes shake {
+    0%, 100% {
+        transform: rotate(0);
+    }
+    25% {
+        transform: rotate(-7deg);
+    }
+    50% {
+        transform: rotate(7deg);
+    }
+    75% {
+        transform: rotate(-5deg);
+    }
+}
+
+.no-text {
+    color: #659edc;
+    font-size: 27px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.message {
+    color: #819dbb;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+.message strong {
+    color: #527da9;
+}
+
+.divider {
+    color: #9bbbdc;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+/* REMINDER */
+.reminder {
+    background: #edf5ff;
+    padding: 20px;
+    border-radius: 22px;
+    border: 1px solid #dceaff;
+    margin-top: 20px;
+}
+
+.reminder h2 {
+    color: #527da9;
+    font-size: 19px;
+}
+
+.reminder p {
+    color: #718eae;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+/* BACK BUTTON */
+.back-button {
+    margin-top: 20px;
+    padding: 15px 28px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(
+        135deg,
+        #9fc5eb,
+        #719dce
+    );
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #789bc855;
+    transition: .3s;
+    font-family: inherit;
+}
+
+.back-button:hover {
+    transform: scale(1.06);
+    background: #527da9;
+}
+
+.footer {
+    color: #9bb3ce;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+/* MOBILE */
+@media(max-width:480px) {
+    h1 {
+        font-size: 27px;
+    }
+
+    .bunny {
+        width: 230px;
+        height: 230px;
+    }
+
+    .no-text {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 25px 18px;
+    }
+
+    .home-logo {
+        top: 12px;
+        left: 12px;
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME LOGO OUTSIDE CONTAINER -->
+<a href="index.html"
+   class="home-logo"
+   title="Back to Start">
+    🏠
+</a>
+
+<!-- MAIN CARD -->
+<div class="card">
+
+    <div class="top">
+        ✧ EXCUSE ME, SIR! ✧
+    </div>
+
+    <h1>WAIT A MINUTE!! 😤</h1>
+
+    <!-- BIG BUNNY GIF -->
+    <img
+        class="bunny"
+        src="stickers/no.gif"
+        alt="Cute bunny saying no"
+    >
+
+    <div class="no-text">
+        NO NONONONO!! 🐰
+    </div>
+
+    <p class="message">
+        HELLOOOO, MISTER!!
+
+        <br><br>
+
+        Where do you think you're going?! 😭
+
+        <br><br>
+
+        You can't just skip everything
+        and go straight to 2027!
+
+        <br><br>
+
+        <strong>
+            WE ARE NOT DONE WITH 2026 YET!!
+        </strong>
+    </p>
+
+    <div class="divider">
+        ♡ ───── ♡
+    </div>
+
+    <!-- REMINDER -->
+    <div class="reminder">
+
+        <h2>One more thing!! 🎀</h2>
+
+        <p>
+            Before you even think about entering 2027,
+            you still have to read something.
+
+            <br><br>
+
+            My little thank-you, appreciation,
+            and all the things I want you to know.
+
+            <br><br>
+
+            So be a good boy and go back first!
+            HAHAHAHA! 🤣💙
+        </p>
+
+    </div>
+
+    <button
+        class="back-button"
+        onclick="goBack()"
+    >
+        Okay, take me back! ♡
+    </button>
+
+    <div class="footer">
+        Nice try, but this bunny is watching you! 👀
+    </div>
+
+</div>
+
+<script>
+
+function goBack() {
+    window.location.href = "home.html";
+}
+
+</script>
+
+</body>
+</html>
+>>>>>>> a7c04d6e554a72cdab9d12d5210403e3a82ece3a

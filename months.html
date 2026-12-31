@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="en">
@@ -423,3 +424,430 @@ function goToLastTime() {
 
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Little Memories of 2026 💙</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #dceeff,
+        #c4dcf5,
+        #edf6ff
+    );
+    color: #527da9;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    padding: 45px 15px 25px;
+}
+
+.header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+    color: #426c9b;
+}
+
+.header p {
+    color: #819dbb;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* DECORATIONS */
+.decoration {
+    font-size: 25px;
+    margin: 10px;
+}
+
+/* MONTH GRID */
+.month-container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 20px auto 50px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* MONTH CARDS */
+.month-link {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+.month-card {
+    background: rgba(255,255,255,0.85);
+    border: 2px solid white;
+    border-radius: 25px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 7px 22px #789bc833;
+    transition: .3s ease;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.month-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 28px #789bc855;
+    background: #ffffff;
+}
+
+.month-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    border-radius: 18px;
+    background: #edf5ff;
+}
+
+.month-card h2 {
+    color: #527da9;
+    font-size: 20px;
+    margin: 14px 0 5px;
+}
+
+.month-card p {
+    color: #91a9c4;
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.month-number {
+    display: inline-block;
+    padding: 5px 13px;
+    background: #e2efff;
+    border-radius: 20px;
+    color: #7198c1;
+    font-size: 11px;
+    margin-top: 8px;
+}
+
+.click-text {
+    color: #7198c1 !important;
+    font-size: 11px !important;
+    margin-top: 12px !important;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 20px;
+    color: #819dbb;
+    font-size: 13px;
+}
+
+/* BUTTON CONTAINER */
+.button-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 0 15px 45px;
+}
+/* HOME LOGO */
+.home-logo {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #ffffffdd;
+    color: #527da9;
+    font-size: 23px;
+    text-decoration: none;
+    border: 1px solid white;
+    box-shadow: 0 5px 15px #789bc833;
+    transition: .3s;
+}
+
+.home-logo:hover {
+    background: #8db5df;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* BACK BUTTON */
+.back-button {
+    display: block;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #8db5df;
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    transition: .3s;
+    box-shadow: 0 5px 15px #789bc833;
+}
+
+.back-button:hover {
+    background: #527da9;
+    transform: scale(1.05);
+}
+
+/* LAST TIME BUTTON */
+.last-time-button {
+    display: block;
+    padding: 15px 30px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background: linear-gradient(
+        135deg,
+        #719bc8,
+        #527da9
+    );
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s ease;
+    box-shadow: 0 7px 20px #789bc855;
+    letter-spacing: .5px;
+}
+
+.last-time-button:hover {
+    background: linear-gradient(
+        135deg,
+        #527da9,
+        #426c9b
+    );
+    transform: scale(1.08);
+    box-shadow: 0 10px 25px #527da977;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+    .month-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 13px;
+        width: 94%;
+    }
+
+    .month-card {
+        padding: 12px;
+    }
+
+    .month-card img {
+        height: 115px;
+    }
+
+    .month-card h2 {
+        font-size: 16px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 380px) {
+    .month-container {
+        grid-template-columns: 1fr;
+        max-width: 280px;
+    }
+}
+</style>
+</head>
+
+<body>
+<a href="index.html"
+   class="home-logo"
+   title="Back to Start">
+    🏠
+</a>
+<!-- HEADER -->
+<div class="header">
+
+    <div class="decoration">🦋 ✧ 💙 ✧ 🦋</div>
+
+    <h1>Our Little 2026 ♡</h1>
+
+    <p>
+        Ten little months, countless memories.<br>
+        A little journey through time, just for us.
+    </p>
+
+    <div class="decoration">🌷 ☁️ 🩵 🌷</div>
+
+</div>
+
+
+<!-- MONTH COLLECTION -->
+<div class="month-container">
+
+    <!-- JANUARY -->
+    <a href="memory.html?month=January" class="month-link">
+        <div class="month-card">
+            <img src="stickers/january.gif" alt="January GIF">
+            <h2>January</h2>
+            <p>A fresh beginning ♡</p>
+            <span class="month-number">01 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- FEBRUARY -->
+    <a href="memory.html?month=February" class="month-link">
+        <div class="month-card">
+            <img src="stickers/february.gif" alt="February GIF">
+            <h2>February</h2>
+            <p>A month full of love 💙</p>
+            <span class="month-number">02 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- MARCH -->
+    <a href="memory.html?month=March" class="month-link">
+        <div class="month-card">
+            <img src="stickers/march.gif" alt="March GIF">
+            <h2>March</h2>
+            <p>Growing in different directions. 🥀</p>
+            <span class="month-number">03 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- APRIL -->
+    <a href="memory.html?month=April" class="month-link">
+        <div class="month-card">
+            <img src="stickers/april.gif" alt="April GIF">
+            <h2>April</h2>
+            <p>Little moments, big smiles ☁️</p>
+            <span class="month-number">04 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- MAY -->
+    <a href="memory.html?month=May" class="month-link">
+        <div class="month-card">
+            <img src="stickers/may.gif" alt="May GIF">
+            <h2>May</h2>
+            <p>My favorite person ♡</p>
+            <span class="month-number">05 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- JUNE -->
+    <a href="memory.html?month=June" class="month-link">
+        <div class="month-card">
+            <img src="stickers/june.gif" alt="June GIF">
+            <h2>June</h2>
+            <p>Halfway through our journey 🦋</p>
+            <span class="month-number">06 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- JULY -->
+    <a href="memory.html?month=July" class="month-link">
+        <div class="month-card">
+            <img src="stickers/july.gif" alt="July GIF">
+            <h2>July</h2>
+            <p>More reasons to smile 💗</p>
+            <span class="month-number">07 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- AUGUST -->
+    <a href="memory.html?month=August" class="month-link">
+        <div class="month-card">
+            <img src="stickers/august.gif" alt="August GIF">
+            <h2>August</h2>
+            <p>Forever my sunshine ☀️</p>
+            <span class="month-number">08 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- SEPTEMBER -->
+    <a href="memory.html?month=September" class="month-link">
+        <div class="month-card">
+            <img src="stickers/september.gif" alt="September GIF">
+            <h2>September</h2>
+            <p>Another month with you 💙</p>
+            <span class="month-number">09 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+    <!-- OCTOBER -->
+    <a href="memory.html?month=October" class="month-link">
+        <div class="month-card">
+            <img src="stickers/october.gif" alt="October GIF">
+            <h2>October</h2>
+            <p>Some endings leave memories that never fade. 🌸</p>
+            <span class="month-number">10 / 2026</span>
+            <p class="click-text">♡ Click to open memory ♡</p>
+        </div>
+    </a>
+
+</div>
+
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>♡ Every month is special because you're in it. ♡</p>
+    <p>Made with love, just for you. 💙</p>
+</div>
+
+
+<!-- BUTTONS -->
+<div class="button-container">
+
+    <button class="back-button" onclick="goBack()">
+        ← Back to Christmas Surprise
+    </button>
+
+    <button class="last-time-button" onclick="goToLastTime()">
+        ♡ Feel Me for the Last Time ♡
+    </button>
+
+</div>
+
+
+<script>
+
+// BACK TO HOME
+function goBack() {
+    window.location.href = "home.html";
+}
+
+// FEEL ME FOR THE LAST TIME
+function goToLastTime() {
+    window.location.href = "lasttime.html";
+}
+
+</script>
+
+</body>
+</html>
+>>>>>>> a7c04d6e554a72cdab9d12d5210403e3a82ece3a

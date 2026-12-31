@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="en">
@@ -585,3 +586,592 @@ function goForward() {
 
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>One Last Letter for You 💙</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #dceeff,
+        #c4dcf5,
+        #edf6ff,
+        #d8eaff
+    );
+    color: #527da9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    text-align: center;
+}
+
+.header {
+    margin-bottom: 35px;
+}
+
+.header .decoration {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: 30px;
+    color: #426c9b;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 13px;
+    color: #819dbb;
+    line-height: 1.8;
+}
+
+.envelope-wrapper {
+    position: relative;
+    width: 320px;
+    height: 220px;
+    margin: 60px auto;
+    cursor: pointer;
+    perspective: 1000px;
+}
+
+.envelope {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #a9c9ed;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px #789bc855;
+    overflow: hidden;
+}
+
+.envelope::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 160px solid #c5ddf5;
+    border-right: 160px solid #c5ddf5;
+    border-top: 110px solid transparent;
+    z-index: 3;
+}
+
+.envelope::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 160px solid transparent;
+    border-right: 160px solid transparent;
+    border-bottom: 120px solid #d9eaff;
+    z-index: 2;
+}
+
+.flap {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 160px solid transparent;
+    border-right: 160px solid transparent;
+    border-top: 125px solid #8db5df;
+    transform-origin: top;
+    transition: transform 1s ease;
+    z-index: 5;
+}
+
+.letter {
+    position: absolute;
+    width: 88%;
+    height: 190px;
+    background: #ffffff;
+    border-radius: 10px;
+    left: 6%;
+    top: 15px;
+    z-index: 2;
+    transition: transform 1s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #7198c1;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.envelope-wrapper.open .flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.envelope-wrapper.open .letter {
+    transform: translateY(-145px);
+}
+
+.seal {
+    position: absolute;
+    width: 45px;
+    height: 45px;
+    background: #719bc8;
+    border: 3px solid white;
+    border-radius: 50%;
+    z-index: 6;
+    top: 85px;
+    left: calc(50% - 22px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    transition: .5s;
+}
+
+.envelope-wrapper.open .seal {
+    opacity: 0;
+}
+
+.open-text {
+    margin-top: -25px;
+    color: #527da9;
+    font-size: 14px;
+    font-weight: bold;
+    animation: float 2s infinite ease-in-out;
+}
+
+.letter-content {
+    display: none;
+    background: rgba(255,255,255,.93);
+    border: 2px solid white;
+    border-radius: 25px;
+    padding: 35px 30px;
+    margin: 45px auto 25px;
+    text-align: left;
+    box-shadow: 0 12px 35px #789bc833;
+    line-height: 1.9;
+    animation: fadeIn 1.2s ease;
+}
+
+.letter-content.show {
+    display: block;
+}
+
+.letter-content h2 {
+    text-align: center;
+    color: #426c9b;
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.letter-content p {
+    font-size: 14px;
+    color: #6688ad;
+    margin-bottom: 18px;
+}
+
+.signature {
+    text-align: right;
+    margin-top: 30px;
+    color: #527da9;
+    font-style: italic;
+}
+
+.footer {
+    margin-top: 35px;
+    color: #819dbb;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.home-logo {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #ffffffdd;
+    color: #527da9;
+    font-size: 23px;
+    text-decoration: none;
+    border: 1px solid white;
+    box-shadow: 0 5px 15px #789bc833;
+    transition: .3s;
+}
+
+.home-logo:hover {
+    background: #8db5df;
+    color: white;
+    transform: scale(1.1);
+}
+
+.back-button,
+.forward-button {
+    margin: 12px 6px;
+    padding: 13px 25px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background: #8db5df;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+    font-size: 13px;
+}
+
+.back-button:hover,
+.forward-button:hover {
+    background: #527da9;
+    transform: scale(1.05);
+}
+
+.forward-button {
+    background: #527da9;
+}
+
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 500px) {
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .envelope-wrapper {
+        width: 280px;
+        height: 195px;
+    }
+
+    .envelope::before {
+        border-left-width: 140px;
+        border-right-width: 140px;
+        border-top-width: 100px;
+    }
+
+    .envelope::after {
+        border-left-width: 140px;
+        border-right-width: 140px;
+        border-bottom-width: 105px;
+    }
+
+    .flap {
+        border-left-width: 140px;
+        border-right-width: 140px;
+        border-top-width: 110px;
+    }
+
+    .letter-content {
+        padding: 25px 20px;
+    }
+
+    .back-button,
+    .forward-button {
+        display: block;
+        margin: 12px auto;
+        width: 90%;
+    }
+}
+.forward-button {
+    display: none;
+    opacity: 0;
+    animation: fadeIn 1.2s ease forwards;
+}
+
+.forward-button.show {
+    display: inline-block;
+}
+</style>
+</head>
+
+<body>
+
+<a href="index.html" class="home-logo" title="Back to Start">
+    🏠
+</a>
+
+<div class="container">
+
+    <div class="header">
+        <div class="decoration">🦋 ♡ ☁️ ♡ 🦋</div>
+
+        <h1>A Little Letter for You</h1>
+
+        <p>
+            Before this year becomes another memory,<br>
+            there's something I'd like you to read. 💙
+        </p>
+    </div>
+
+    <div class="envelope-wrapper"
+         id="envelope"
+         onclick="openLetter()">
+
+        <div class="letter">
+            A little message for you ♡
+        </div>
+
+        <div class="envelope"></div>
+        <div class="flap"></div>
+        <div class="seal">♡</div>
+
+    </div>
+
+    <p class="open-text" id="openText">
+        ✧ Click the envelope to open me ✧
+    </p>
+
+    <div class="letter-content" id="letterContent">
+
+        <h2>To Someone Who Was Once Special to Me ♡</h2>
+
+        <p>Hi! I hope you're doing okay.</p>
+
+        <p>
+            I don't really know how to begin this letter, but I
+            just want to take a little moment to say thank you.
+            Thank you for being part of my 2026 and for becoming
+            someone who gave me memories that I will always
+            appreciate.
+        </p>
+
+        <p>
+            Even though things didn't turn out the way we might
+            have imagined, I don't want that to erase all the
+            good things that happened. There were moments when
+            you made me smile, times when you made ordinary days
+            feel special, and memories that I am genuinely
+            thankful I got to experience.
+        </p>
+
+        <p>
+            I know that life doesn't always go according to what
+            we want. Sometimes people meet, share beautiful
+            moments, learn from each other, and eventually take
+            different paths. And that's okay. Not everything
+            has to last forever to have meant something.
+        </p>
+
+        <p>
+            And there's one more thing I really want you to know.
+            Please don't ever think that you did something wrong
+            or that you weren't enough. You did your best, and
+            I hope you know that I saw it. I saw your efforts,
+            the little things you did, the ways you tried, and
+            even the things you probably thought I didn't notice.
+            I may not have always said it, but I appreciated
+            them more than you know.
+        </p>
+
+        <p>
+            Please don't ever question your worth because of how
+            things turned out between us. There's nothing wrong
+            with you. You're a genuinely good person, and you
+            have so many wonderful things about you. Just because
+            things didn't work out doesn't mean you failed or
+            that you weren't deserving of love. Sometimes,
+            things simply don't go the way we hoped, and that
+            doesn't make either person less worthy.
+        </p>
+
+        <p>
+            I hope you never become too hard on yourself.
+            I hope you never feel like you have to change
+            everything about who you are just to be enough
+            for someone. You are already someone worth
+            appreciating. Keep being kind, keep being genuine,
+            and never lose the good heart that you have.
+            I hope you see yourself the way I saw you:
+            someone who tried, someone who cared, and
+            someone who deserves happiness too.
+        </p>
+
+        <p>
+            One thing I really want you to remember is to
+            <b>never stop smiling.</b> I hope you continue finding
+            reasons to laugh, even on days when everything feels
+            a little heavy. I hope you surround yourself with
+            people who make you feel appreciated, understood,
+            and genuinely happy.
+        </p>
+
+        <p>
+            Please don't forget to take care of yourself.
+            Don't be too hard on yourself when things don't go
+            perfectly. Celebrate your little achievements,
+            enjoy the simple things, chase the dreams you have,
+            and never lose the parts of yourself that make you
+            who you are.
+        </p>
+
+        <p>
+            I hope life treats you kindly. I hope you get
+            opportunities that make you excited about tomorrow,
+            experiences that make you proud, and happiness that
+            doesn't depend on anyone else. You deserve to be
+            happy, and I sincerely hope you find that happiness
+            wherever life takes you.
+        </p>
+
+        <p>
+            If there's one thing I wish for you, it's that you
+            keep choosing yourself, keep growing, and keep
+            becoming the person you want to be. Don't let the
+            difficult days make you forget how much good
+            there is still waiting for you.
+        </p>
+
+        <p>
+            As this little chapter comes to an end, I just want
+            you to know that I am grateful. No bitterness,
+            no regrets about the good memories, just a sincere
+            thank you for being part of a chapter of my life.
+        </p>
+
+        <p>
+            Maybe we won't be sharing every little update or
+            every ordinary day anymore, but I will still wish
+            good things for you from wherever life takes me.
+        </p>
+
+        <p>
+            So, please keep smiling, okay? Keep laughing loudly,
+            keep doing the things you love, and don't forget
+            that you deserve all the beautiful things life
+            has to offer.
+        </p>
+
+        <p>
+            Thank you for the memories, the lessons, the efforts,
+            and the moments that made this year meaningful.
+            I hope the coming days are gentle with you.
+        </p>
+
+        <p>
+            Take care of yourself, okay? I hope you continue
+            smiling, growing, and finding happiness in even
+            the smallest things. You deserve good things,
+            and I genuinely hope life gives you plenty of them.
+        </p>
+
+        <p>
+            I may no longer be the person beside you, but
+            I'll always hope that life gives you every reason
+            to smile. You deserve a happiness that stays.
+        </p>
+
+        <div class="signature">
+            With appreciation and warm wishes,<br>
+            Someone who is thankful to have known you. 💙
+            <p>chummy!!!</p>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>
+            ♡ Some memories stay beautiful, even when
+            the chapter ends. ♡
+        </p>
+
+        <p>Thank you for being part of my 2026. 🦋</p>
+    </div>
+
+    <button class="back-button" onclick="goBack()">
+        ← Back to Our Memories
+    </button>
+
+    <button class="forward-button" onclick="goForward()">
+        Looking Forward to 2027 ✨ →
+    </button>
+
+</div>
+
+<script>
+function openLetter() {
+
+    const envelope = document.getElementById("envelope");
+    const letterContent = document.getElementById("letterContent");
+    const openText = document.getElementById("openText");
+    const forwardButton = document.querySelector(".forward-button");
+
+    if (envelope.classList.contains("open")) {
+        return;
+    }
+
+    envelope.classList.add("open");
+
+    openText.textContent =
+        "♡ A little message, just for you ♡";
+
+    setTimeout(function() {
+
+        letterContent.classList.add("show");
+
+        forwardButton.classList.add("show");
+
+        letterContent.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    }, 900);
+
+}
+
+function goBack() {
+    window.location.href = "months.html";
+}
+
+function goForward() {
+    window.location.href = "2027.html";
+}
+
+</script>
+
+</body>
+</html>
+>>>>>>> a7c04d6e554a72cdab9d12d5210403e3a82ece3a

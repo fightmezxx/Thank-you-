@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="en">
@@ -349,3 +350,356 @@ function goForward() {
 
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Christmas & New Year Surprise 💙</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #dceeff,
+        #b9d7f5,
+        #edf6ff
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    overflow-y: auto;
+    color: #527da9;
+    padding: 65px 0 25px;
+}
+
+/* HOME LOGO - OUTSIDE MAIN CARD */
+.home-logo {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #ffffffdd;
+    color: #527da9;
+    font-size: 23px;
+    text-decoration: none;
+    border: 1px solid white;
+    box-shadow: 0 5px 15px #789bc833;
+    transition: .3s;
+}
+
+.home-logo:hover {
+    background: #8db5df;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* SNOW */
+.snow {
+    position: fixed;
+    top: -20px;
+    color: white;
+    font-size: 18px;
+    animation: snowfall linear infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+@keyframes snowfall {
+    0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 0;
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* MAIN CARD */
+.card {
+    position: relative;
+    z-index: 2;
+    width: min(90%, 480px);
+    padding: 35px 25px;
+    border-radius: 35px;
+    background: rgba(255,255,255,.82);
+    box-shadow: 0 15px 45px #779bc955;
+    text-align: center;
+    border: 2px solid white;
+    animation: appear 1.5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* HEADINGS */
+.top-text {
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #8aabc9;
+    margin-bottom: 12px;
+}
+
+h1 {
+    font-size: 35px;
+    line-height: 1.3;
+    color: #527da9;
+    margin: 10px 0;
+}
+
+h1 span {
+    color: #82aedd;
+}
+
+/* MESSAGE */
+.message {
+    color: #819dbb;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+/* BUNNY */
+.bunny {
+    width: 190px;
+    height: 190px;
+    object-fit: contain;
+    margin: 15px auto;
+    display: block;
+    animation: bunnyFloat 3s ease-in-out infinite;
+    filter: drop-shadow(0 8px 10px #789bc833);
+}
+
+@keyframes bunnyFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* DIVIDER */
+.divider {
+    color: #9bbbdc;
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+/* BUTTONS */
+.button-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.back-button,
+.forward-button {
+    width: 100%;
+    max-width: 280px;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+    font-family: inherit;
+}
+
+.back-button {
+    background: linear-gradient(
+        135deg,
+        #9fc5eb,
+        #719dce
+    );
+    box-shadow: 0 5px 15px #789bc855;
+}
+
+.forward-button {
+    background: linear-gradient(
+        135deg,
+        #b3cde9,
+        #8aadd4
+    );
+    box-shadow: 0 5px 15px #789bc855;
+}
+
+.back-button:hover,
+.forward-button:hover {
+    transform: scale(1.06);
+    background: #527da9;
+}
+
+/* FOOTER */
+.footer {
+    font-size: 12px;
+    color: #9bb3ce;
+    margin-top: 22px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width:480px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .bunny {
+        width: 155px;
+        height: 155px;
+    }
+
+    .card {
+        padding: 28px 18px;
+    }
+
+    .home-logo {
+        top: 12px;
+        left: 12px;
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HOME LOGO -->
+<a href="index.html"
+   class="home-logo"
+   title="Back to Start">
+    🏠
+</a>
+
+<!-- SNOW -->
+<div class="snow" style="left:5%;animation-duration:7s;">❄</div>
+<div class="snow" style="left:15%;animation-duration:9s;animation-delay:2s;">✧</div>
+<div class="snow" style="left:28%;animation-duration:8s;animation-delay:1s;">❄</div>
+<div class="snow" style="left:42%;animation-duration:10s;animation-delay:3s;">✧</div>
+<div class="snow" style="left:55%;animation-duration:7s;animation-delay:1s;">❄</div>
+<div class="snow" style="left:70%;animation-duration:9s;animation-delay:2s;">✧</div>
+<div class="snow" style="left:85%;animation-duration:8s;animation-delay:4s;">❄</div>
+<div class="snow" style="left:95%;animation-duration:10s;animation-delay:1s;">✧</div>
+
+<!-- MAIN CARD -->
+<div class="card">
+
+    <div class="top-text">
+        ✧ A LITTLE CHRISTMAS SURPRISE ✧
+    </div>
+
+    <h1>
+        Merry Christmas
+        <span>&</span>
+        Happy New Year!
+    </h1>
+
+    <div class="divider">
+        ♡ ❄ ♡
+    </div>
+
+    <!-- BUNNY GIF -->
+    <img
+        class="bunny"
+        src="stickers/cute.gif"
+        alt="Cute dancing bunny"
+    >
+
+    <p class="message">
+        To my favorite person, <br>
+        may your days be filled with happiness,
+        warmth, and beautiful memories.
+
+        <br><br>
+
+        Thank you for being one of my
+        favorite parts of this year. 💙
+    </p>
+
+    <div class="divider">
+        ✧･ﾟ: *✧･ﾟ:*
+    </div>
+
+    <!-- NAVIGATION BUTTONS -->
+    <div class="button-group">
+
+        <button
+            class="back-button"
+            onclick="goBack()">
+
+            Wanna go back to year 2026? ♡
+
+        </button>
+
+        <button
+            class="forward-button"
+            onclick="goForward()">
+
+            Can I continue to 2027? ➜ 🎀
+
+        </button>
+
+    </div>
+
+    <div class="footer">
+        Made with love, just for you 💙
+    </div>
+
+</div>
+
+<script>
+
+// GO BACK TO 2026 MEMORIES
+function goBack() {
+    window.location.href = "months.html";
+}
+
+// TRY TO CONTINUE TO 2027
+function goForward() {
+    window.location.href = "thankyou.html";
+}
+
+</script>
+
+</body>
+</html>
+>>>>>>> a7c04d6e554a72cdab9d12d5210403e3a82ece3a

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 <!DOCTYPE html>
 <html lang="en">
@@ -688,3 +689,695 @@ function goBack() {
 
 </body>
 </html>
+=======
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Little Memories 💙</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        135deg,
+        #dceeff,
+        #c4dcf5,
+        #edf6ff,
+        #d8eaff
+    );
+    color: #527da9;
+    padding: 25px;
+}
+
+/* HEADER */
+.header {
+    text-align: center;
+    margin: 25px 0 40px;
+}
+
+.header h1 {
+    font-size: 34px;
+    color: #426c9b;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+.header p {
+    color: #819dbb;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* MAIN LAYOUT */
+.memory-container {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* CARDS */
+.media-card {
+    background: rgba(255,255,255,.88);
+    border: 2px solid white;
+    border-radius: 28px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 12px 35px #789bc833;
+    transition: .3s ease;
+    animation: fadeIn 1s ease;
+}
+
+.media-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px #789bc855;
+}
+
+.media-card h2 {
+    color: #527da9;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.media-card p {
+    color: #91a9c4;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* PHOTO GALLERY */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* CLICKABLE PHOTOS */
+.photo-gallery img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    padding: 7px;
+    background: white;
+    border: 1px solid #e2efff;
+    border-radius: 15px;
+    box-shadow: 0 7px 18px #789bc833;
+    transition: .35s ease;
+    cursor: pointer;
+}
+
+.photo-gallery img:hover {
+    transform: translateY(-7px) rotate(-2deg);
+    box-shadow: 0 12px 25px #789bc855;
+}
+
+/* FULL IMAGE POPUP */
+.image-modal {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    inset: 0;
+    background: rgba(24, 49, 78, .88);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.image-modal.active {
+    display: flex;
+    animation: modalFade .3s ease;
+}
+
+.modal-content {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border: 6px solid white;
+    border-radius: 15px;
+    box-shadow: 0 10px 40px #00000055;
+    animation: zoomIn .3s ease;
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.close-modal:hover {
+    color: #b9dcff;
+}
+
+.modal-caption {
+    position: absolute;
+    bottom: 20px;
+    color: white;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* VIDEO */
+.video-box {
+    width: 100%;
+    background: #eaf3ff;
+    border: 2px solid white;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 22px 0;
+    box-shadow: 0 5px 15px #789bc822;
+}
+
+video {
+    width: 100%;
+    max-height: 320px;
+    display: block;
+    border-radius: 16px;
+}
+
+/* AUDIO */
+.audio-box {
+    background: linear-gradient(
+        135deg,
+        #edf5ff,
+        #dceaff
+    );
+    border: 1px solid white;
+    padding: 25px 15px;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0 5px 15px #789bc822;
+}
+
+.music-icon {
+    font-size: 60px;
+    animation: float 3s ease-in-out infinite;
+    margin-bottom: 20px;
+}
+
+audio {
+    width: 100%;
+    accent-color: #719bc8;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #819dbb;
+    font-size: 13px;
+    line-height: 1.8;
+}
+/* HOME LOGO */
+.home-logo {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 100;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #ffffffdd;
+    color: #527da9;
+    font-size: 23px;
+    text-decoration: none;
+    border: 1px solid white;
+    box-shadow: 0 5px 15px #789bc833;
+    transition: .3s;
+}
+
+.home-logo:hover {
+    background: #8db5df;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* BACK BUTTON */
+.back-button {
+    display: block;
+    margin: 25px auto;
+    padding: 14px 28px;
+    border: 2px solid white;
+    border-radius: 30px;
+    background: #8db5df;
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #789bc833;
+    transition: .3s ease;
+}
+
+.back-button:hover {
+    background: #527da9;
+    transform: scale(1.06);
+}
+
+/* ANIMATIONS */
+@keyframes float {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes modalFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(.85);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* JANUARY-MARCH */
+.memory-container.music-only {
+    grid-template-columns: 1fr 1fr;
+}
+
+.memory-container.music-only .media-card {
+    min-height: 350px;
+}
+
+/* MOBILE */
+@media(max-width: 650px) {
+    body {
+        padding: 15px;
+    }
+
+    .memory-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .header h1 {
+        font-size: 26px;
+    }
+
+    .media-card {
+        padding: 18px;
+    }
+
+    .photo-gallery {
+        gap: 10px;
+    }
+
+    .photo-gallery img {
+        height: 190px;
+    }
+
+    .modal-content {
+        max-width: 96%;
+        max-height: 75vh;
+    }
+
+    .close-modal {
+        top: 10px;
+        right: 18px;
+    }
+}
+
+@media(max-width: 380px) {
+    .photo-gallery img {
+        height: 150px;
+    }
+}
+</style>
+</head>
+
+<body>
+    <!-- HOME LOGO -->
+<a href="index.html"
+   class="home-logo"
+   title="Back to Start">
+    🏠
+</a>
+
+<!-- HEADER -->
+<div class="header">
+
+    <div style="font-size:25px;">🦋 ♡ ☁️ ♡ 🦋</div>
+
+    <h1 id="monthTitle">Our Little Memory</h1>
+
+    <p>
+        A little collection of moments
+        that I want to keep forever. 💙
+    </p>
+
+</div>
+
+
+<!-- MAIN CONTENT -->
+<div class="memory-container" id="memoryContainer">
+
+    <!-- LEFT: TWO PHOTOS -->
+    <div class="media-card">
+
+     <h2>♡ Memories of You ♡</h2>
+
+        <p>Little moments frozen in time 📸</p>
+
+        <div class="photo-gallery" id="photoGallery">
+        </div>
+
+        <p>♡ Click a picture to see it bigger ♡</p>
+
+    </div>
+
+
+    <!-- RIGHT: VIDEO AND MUSIC -->
+    <div class="media-card" id="mediaSection">
+
+        <h2 id="mediaTitle">♡  Special Moments of you ♡</h2>
+
+        <p id="mediaSubtitle">
+            A little video of you 💙
+        </p>
+
+        <!-- VIDEO -->
+        <div class="video-box" id="videoSection">
+
+            <video id="videoPlayer" controls playsinline>
+                Your browser does not support video.
+            </video>
+
+        </div>
+
+        <!-- MUSIC -->
+       <h2>♡ A Voice Message Just for You ♡</h2>
+
+        <div class="audio-box">
+
+            <div class="music-icon">🎵</div>
+
+            <audio id="audioPlayer" controls>
+                Your browser does not support audio.
+            </audio>
+
+            <p> ♡</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- FULL IMAGE MODAL -->
+<div class="image-modal" id="imageModal">
+
+    <button class="close-modal" id="closeModal"
+        aria-label="Close image">&times;</button>
+
+    <img class="modal-content" id="fullImage" alt="Full memory">
+
+    <div class="modal-caption" id="modalCaption"></div>
+
+</div>
+
+
+<!-- FOOTER -->
+<div class="footer">
+
+    <p>
+        ♡ Every picture has a memory.
+        Every song has a feeling. ♡
+    </p>
+
+    <p>Made with love, just for you. 💙</p>
+
+</div>
+
+
+<button class="back-button" onclick="goBack()">
+    ← Back to Our 2026
+</button>
+
+
+<script>
+
+// GET SELECTED MONTH
+const params = new URLSearchParams(window.location.search);
+
+const month = params.get("month") || "January";
+
+document.getElementById("monthTitle").textContent =
+    month + " 2026 ♡";
+
+document.title = month + " Memories 💙";
+
+
+// MONTHLY MEMORIES
+const memories = {
+
+    January: {
+        photos: [
+            "memories/january/january.jpg",
+            "memories/january/january2.jpg"
+        ],
+        audio: "memories/january/januarym.m4a"
+    },
+
+    February: {
+        photos: [
+            "memories/january/february.jpg",
+            "memories/january/february2.jpg"
+        ],
+        audio: "memories/january/februarym.m4a"
+    },
+
+    March: {
+        photos: [
+            "memories/january/march.jpg",
+            "memories/january/march2.jpg"
+        ],
+        audio: "memories/january/marchm.m4a"
+    },
+
+    April: {
+        photos: [
+            "memories/january/april.jpg",
+            "memories/january/april2.jpg"
+        ],
+        video: "memories/january/aprilv.mp4",
+        audio: "memories/january/aprilm.m4a"
+    },
+
+    May: {
+        photos: [
+            "memories/january/may.jpg",
+            "memories/january/may2.jpg"
+        ],
+        video: "memories/january/mayv.mp4",
+        audio: "memories/january/maym.m4a"
+    },
+
+    June: {
+        photos: [
+            "memories/january/june.jpg",
+            "memories/january/june2.jpg"
+        ],
+        video: "memories/january/junev.mp4",
+        audio: "memories/january/junem.m4a"
+    },
+
+    July: {
+        photos: [
+            "memories/january/july.jpg",
+            "memories/january/july2.jpg"
+        ],
+        video: "memories/january/julyv.mp4",
+        audio: "memories/january/julym.m4a"
+    },
+
+    August: {
+        photos: [
+            "memories/january/august.jpg",
+            "memories/january/august2.jpg"
+        ],
+        video: "memories/january/augustv.mp4",
+        audio: "memories/january/augustm.m4a"
+    },
+
+    September: {
+        photos: [
+            "memories/january/september.jpg",
+            "memories/january/september2.jpg"
+        ],
+        video: "memories/january/septemberv.mp4",
+        audio: "memories/january/septemberm.m4a"
+    },
+
+    October: {
+        photos: [
+            "memories/january/october.jpg",
+            "memories/january/october2.jpg"
+        ],
+        video: "memories/january/octoberv.mp4",
+        audio: "memories/january/octoberm.m4a"
+    }
+
+};
+
+
+// GET SELECTED MEMORY
+const selectedMemory = memories[month] || memories.January;
+
+
+// DISPLAY TWO CLICKABLE PHOTOS
+const gallery = document.getElementById("photoGallery");
+
+selectedMemory.photos.slice(0, 2).forEach(function(photo, index) {
+
+    const img = document.createElement("img");
+
+    img.src = photo;
+    img.alt = month + " memory " + (index + 1);
+    img.loading = "lazy";
+
+    // OPEN FULL IMAGE WHEN CLICKED
+    img.addEventListener("click", function() {
+        openImage(photo, img.alt);
+    });
+
+    gallery.appendChild(img);
+
+});
+
+
+// FULL IMAGE POPUP
+const imageModal = document.getElementById("imageModal");
+const fullImage = document.getElementById("fullImage");
+const modalCaption = document.getElementById("modalCaption");
+
+function openImage(photo, caption) {
+
+    fullImage.src = photo;
+    modalCaption.textContent = caption;
+
+    imageModal.classList.add("active");
+    document.body.style.overflow = "hidden";
+
+}
+
+function closeImage() {
+
+    imageModal.classList.remove("active");
+    fullImage.src = "";
+
+    document.body.style.overflow = "";
+
+}
+
+// CLOSE BUTTON
+document.getElementById("closeModal")
+    .addEventListener("click", closeImage);
+
+// CLOSE WHEN CLICKING OUTSIDE IMAGE
+imageModal.addEventListener("click", function(event) {
+
+    if (event.target === imageModal) {
+        closeImage();
+    }
+
+});
+
+// CLOSE USING ESCAPE KEY
+document.addEventListener("keydown", function(event) {
+
+    if (event.key === "Escape") {
+        closeImage();
+    }
+
+});
+
+
+// GET VIDEO ELEMENTS
+const videoSection = document.getElementById("videoSection");
+const videoPlayer = document.getElementById("videoPlayer");
+
+
+// JANUARY, FEBRUARY, MARCH: NO VIDEO
+if (!selectedMemory.video) {
+
+    videoSection.style.display = "none";
+
+    document.getElementById("mediaTitle").textContent =
+        "♡ ♡";
+
+    document.getElementById("mediaSubtitle").textContent =
+        "";
+
+    document.getElementById("memoryContainer")
+        .classList.add("music-only");
+
+} else {
+
+    // APRIL TO OCTOBER: SHOW VIDEO
+    videoSection.style.display = "block";
+
+    videoPlayer.src = selectedMemory.video;
+
+}
+
+
+// SET AUDIO
+const audioPlayer = document.getElementById("audioPlayer");
+
+audioPlayer.src = selectedMemory.audio;
+
+
+// BACK BUTTON
+function goBack() {
+    window.location.href = "months.html";
+}
+
+</script>
+
+</body>
+</html>
+>>>>>>> a7c04d6e554a72cdab9d12d5210403e3a82ece3a
